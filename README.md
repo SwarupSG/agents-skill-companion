@@ -1,5 +1,7 @@
 # Agent Configuration Files for the Cohort Repo
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE.md)
+
 These files teach your AI agent how to help you **understand and evaluate** code — not just generate more of it.
 
 ---
